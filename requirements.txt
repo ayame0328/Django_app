@@ -6,4 +6,4 @@ whitenoise
 django-heroku
 django-ckeditor
 Pillow
-
+#sample
